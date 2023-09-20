@@ -1,0 +1,6 @@
+__pycache__/
+.env
+*.log
+*.pyc
+logs/
+dags/__pycache__/

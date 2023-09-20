@@ -1,0 +1,7 @@
+{
+  "bets": [
+    {"bet_id":"b1","user_id":"u10","event_id":"e100","bet_amount":25.5,"created_at":"2023-03-02T09:12:00Z"},
+    {"bet_id":"b2","user_id":"u11","event_id":"e101","bet_amount":15.0,"created_at":"2023-03-02T10:35:00Z"},
+    {"bet_id":"b3","user_id":"u10","event_id":"e102","bet_amount":40.0,"created_at":"2023-03-03T11:05:00Z"}
+  ]
+}

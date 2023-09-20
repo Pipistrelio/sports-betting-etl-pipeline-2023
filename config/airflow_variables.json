@@ -1,0 +1,5 @@
+{
+  "data_base_path": ".",
+  "use_sample_data": true,
+  "email_alerts": ["alerts@emailsample.com"]
+}
